@@ -17,7 +17,7 @@
     <label for="title">Naslov:</label>
     <input type="text" id="title" name="title" value="{{ old('title', $book->title) }}"><br><br>
 
-    <label for="year">Godina izdanja:</label>
+    <label for="year">Godina:</label>
     <input type="number" id="year" name="year" value="{{ old('year', $book->year) }}"><br><br>
 
     <button type="submit">Spremi promjene</button>
